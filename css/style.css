@@ -1,0 +1,182 @@
+.maincomponent
+{
+    background-color:rgba(33, 101, 168, 0.842);
+    text-align: center;
+    color: black;
+}
+.boxcls
+{
+    border:2px solid rgb(3, 91, 154)
+}
+.box
+{
+    width: 180px;
+    height: 180px;
+    font-size: 6em;
+    background-color: cornflowerblue;
+}
+ #box1
+
+ {
+    background-color: cadetblue;
+ }
+ #box1:hover
+ {
+    background-color: cadetblue;
+    width:500px;
+    height:250px;
+
+ }
+ #box2
+ {
+    background-color: coral;
+    
+ }
+ #box2:hover
+ {
+    background-color: coral;
+    width:500px;
+    height:250px
+ }
+ #box3
+ {
+    background-color: rgb(197, 103, 237);
+ }
+ #box3:hover
+ {
+    background-color: rgb(194, 128, 255);
+    width:500px;
+    height:250px;
+ }
+ #box4
+ {
+    background-color: darkred;
+ }
+#box4:hover
+{
+    background-color: darkred;
+    width:500px;
+    height:250px;
+}
+#box5
+{
+    background-color: lightcoral;
+}
+#box5:hover
+{
+    background-color: lightcoral;
+    width:500px;
+    height:250px;
+}
+.newbox
+{
+   width: 180px;
+    height: 180px;
+    font-size: 6em;
+    border-radius: 16px;
+    border:2px solid red;
+    background-color: darkred;
+    transition:width 2s;
+}
+#b1
+{
+   background-color: darkcyan;
+   transition-timing-function: linear;
+   width: 500px;
+   height: 250px;
+}
+#b1:hover
+{
+   background-color: dodgerblue;
+   width:300px;
+}
+#b2
+{
+   background-color:cornflowerblue;
+   transition-timing-function: linear;
+   width:500px;
+   height:250px;
+
+}
+#b2:hover
+{
+   background-color: cadetblue;
+   width:300px;
+}
+#b3
+{
+    background-color: aqua;
+   transition-timing-function: linear;
+   width: 500px;
+   height: 250px;
+}
+#b3:hover
+{
+   background-color:aquamarine;
+   width:300px;
+}
+#b4
+{
+    background-color:rgb(26, 133, 97);
+   transition-timing-function: linear;
+   width: 500px;
+   height: 250px;
+}
+#b4:hover
+{
+      background-color:rgb(58, 109, 92);
+      width:300px;
+
+} 
+#b5
+{
+    background-color: rgb(133, 191, 191);
+   transition-timing-function: linear;
+   width: 500px;
+   height: 250px;
+}
+#b5:hover
+{
+     background-color: rgb(73, 136, 199);
+   width:300px;
+}
+.newrotate
+{
+   width:200px;
+   height:150px;
+   border-radius: 16px;
+   background-color: rgb(230, 159, 133);
+   transition: width 2s, height 2s,transform 2s;
+}
+#newrotate:hover
+{
+    width:400px;
+    height: 400px;
+    background-color:rgb(161, 101, 217);
+    transform:rotate(1000deg);
+}
+.scrolltext  
+{
+   font-family: 'lucida grande';
+   font-style: oblique;
+   font-size: 30px;
+   width:100%;
+   color:rgb(138, 11, 7);
+   overflow:hidden;
+   box-sizing: border-box;
+   border: 2px solid darkred; 
+
+}
+.scrolltext span
+{
+   display: inline-block;
+   padding-left: 100%;
+   animation-name: scroll-rigtht-left;
+   animation-duration: 15s;
+   animation-timing-function: linear;
+   animation-iteration-count: infinite;
+}
+@keyframes scroll-right-left{
+     from{transform:translatex(100%);}
+       to{transform:translatex(-100%);}
+}
